@@ -1,0 +1,32 @@
+[
+  {
+    "name": "AntiCensor — замена цензуры",
+    "description": "Заменяет зацензуренные треки нецензурированной версией из открытых баз сообществ. Ставьте вместе с AntiCensor Volume, иначе замена играет поверх оригинала.",
+    "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-work.png",
+    "main": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensor.js",
+    "readme": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-anticensor.md",
+    "authors": [
+      { "name": "Kochan29k", "url": "https://github.com/Kochan29k" },
+      { "name": "vvertax", "url": "https://github.com/vvertax" }
+    ],
+    "tags": ["spotify", "explicit", "censor", "anticensor"]
+  },
+  {
+    "name": "AntiCensor Badges — обводка Explicit",
+    "description": "Красная обводка штатной иконки Explicit у треков, для которых есть замена. Нужен установленный AntiCensor.",
+    "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-badge.png",
+    "main": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensorBadges.js",
+    "readme": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-badges.md",
+    "authors": [{ "name": "Kochan29k", "url": "https://github.com/Kochan29k" }],
+    "tags": ["spotify", "explicit", "badges"]
+  },
+  {
+    "name": "AntiCensor Volume — громкость подмены",
+    "description": "Второй ползунок громкости для заменённого аудио: оригинал уходит в mute, громкость не теряется. Нужен установленный AntiCensor.",
+    "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-work.png",
+    "main": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensorVolume.js",
+    "readme": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-volume.md",
+    "authors": [{ "name": "Kochan29k", "url": "https://github.com/Kochan29k" }],
+    "tags": ["spotify", "volume", "audio"]
+  }
+]
