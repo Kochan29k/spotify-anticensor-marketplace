@@ -23,7 +23,7 @@
   {
     "name": "AntiCensor Volume — громкость подмены",
     "description": "Второй ползунок громкости для заменённого аудио: оригинал уходит в mute, громкость не теряется. Нужен установленный AntiCensor.",
-    "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-work.png",
+    "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-volume.png",
     "main": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensorVolume.js",
     "readme": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-volume.md",
     "authors": [{ "name": "Kochan29k", "url": "https://github.com/Kochan29k" }],
