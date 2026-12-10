@@ -1,9 +1,15 @@
-# AntiCensor Add-ons — карточки Marketplace
+﻿# AntiCensor Add-ons — карточка Marketplace
 
-Служебный репозиторий: только `manifest.json` для [Spicetify Marketplace](https://github.com/spicetify/marketplace). Код, база, установщик и документация лежат в основном репозитории:
+Служебный репозиторий для [Spicetify Marketplace](https://github.com/spicetify/marketplace). Здесь хранится манифест единой карточки **AntiCensor**. Код, база, установщик и документация находятся в основном репозитории:
 
 **https://github.com/Kochan29k/spotify-anticensor-addons**
 
-Файлы расширений подключаются из него по абсолютным ссылкам, поэтому здесь ничего дублировать не нужно. Карточки: AntiCensor, AntiCensor Badges, AntiCensor Volume.
+Все функции объединены в одном расширении AntiCensor: замена треков, отметки, управление громкостью, кнопки `Ex` и `EXPLT`. Отдельные Badges и Volume больше не публикуются как самостоятельные карточки.
 
-Основной репозиторий — форк [vvertax/AntiCensor](https://github.com/vvertax/AntiCensor). Лицензия MIT, кредиты в [NOTICE](https://github.com/Kochan29k/spotify-anticensor-addons/blob/main/NOTICE.md).
+## Связь и новости
+
+- Личная связь, вопросы и сообщения об ошибках: https://t.me/Kochan29k
+- Новости проекта и баг-репорты: https://t.me/memes_kochana
+- Issues: https://github.com/Kochan29k/spotify-anticensor-addons/issues
+
+Основной проект — форк [vvertax/AntiCensor](https://github.com/vvertax/AntiCensor). Лицензия MIT, кредиты — в [NOTICE](https://github.com/Kochan29k/spotify-anticensor-addons/blob/main/NOTICE.md).
