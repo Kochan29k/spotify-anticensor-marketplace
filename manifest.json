@@ -10,7 +10,7 @@
                         "url":  "https://github.com/vvertax"
                     }
                 ],
-    "description":  "Заменяет треки версиями без цензуры, отмечает доступные замены и управляет громкостью через штатный регулятор Spotify. Все функции собраны в одном расширении.",
+    "description":  "Заменяет треки версиями без цензуры, отмечает замены и помогает настроить громкость с помощью RMS от -12 до +12 dB.",
     "readme":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-anticensor.md",
     "tags":  [
                  "spotify",
