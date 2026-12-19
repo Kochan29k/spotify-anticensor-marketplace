@@ -16,7 +16,8 @@
                  "spotify",
                  "explicit",
                  "censor",
-                 "anticensor"
+                 "anticensor",
+                 "macos"
              ],
     "preview":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-work.png",
     "main":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensor.js"
