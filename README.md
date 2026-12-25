@@ -14,7 +14,11 @@
 
 Это одна общая карточка экосистемы AntiCensor, а не обещание, что файл Spicetify устанавливается на iOS, Android или в браузер.
 
-Актуальные сведения о выпуске **1.3.1**, возможностях, ограничениях и снимках экрана — в [README основного проекта](https://github.com/Kochan29k/spotify-anticensor-addons).
+[Последний выпуск](https://github.com/Kochan29k/spotify-anticensor-addons/releases/latest) · [Все скриншоты](https://github.com/Kochan29k/spotify-anticensor-addons#скриншоты)
+
+## Обновление карточки
+
+Источником служит [manifest.json основного проекта](https://github.com/Kochan29k/spotify-anticensor-addons/blob/main/manifest.json). Изменяйте описание и относительные пути там. Файл manifest.json в этом репозитории формируется командой `node sync.mjs` (Node.js 22+). Скрипт проверяет доступность PNG, инструкции и кода перед записью и сохраняет прямые ссылки на main. Код расширения не копируется.
 
 ## Связь и новости
 

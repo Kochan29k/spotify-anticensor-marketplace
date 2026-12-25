@@ -1,25 +1,26 @@
-﻿{
-    "name":  "AntiCensor — замена цензуры",
-    "authors":  [
-                    {
-                        "name":  "Kochan29k",
-                        "url":  "https://github.com/Kochan29k"
-                    },
-                    {
-                        "name":  "vvertax",
-                        "url":  "https://github.com/vvertax"
-                    }
-                ],
-    "description":  "AntiCensor для Spotify Desktop (Windows/macOS) и отдельный iOS-проект EeveeAntiCensor от Roylax1337; Android и браузерная версия в планах.",
-    "readme":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-anticensor.md",
-    "tags":  [
-                 "spotify",
-                 "explicit",
-                 "censor",
-                 "anticensor",
-                 "macos",
-                 "ios"
-             ],
-    "preview":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/preview-work.png",
-    "main":  "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensor.js"
+{
+  "name": "AntiCensor — замена цензуры",
+  "description": "Версии треков без цензуры в Spotify Desktop. Переключайте звук через EXPLT, отмечайте замены и проверяйте плейлисты в Scanner.",
+  "authors": [
+    {
+      "name": "Kochan29k",
+      "url": "https://github.com/Kochan29k"
+    },
+    {
+      "name": "vvertax",
+      "url": "https://github.com/vvertax"
+    }
+  ],
+  "tags": [
+    "spotify",
+    "explicit",
+    "censor",
+    "anticensor",
+    "windows",
+    "macos",
+    "scanner"
+  ],
+  "main": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/extensions/AntiCensor.js",
+  "preview": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/marketplace-vinyl.png",
+  "readme": "https://raw.githubusercontent.com/Kochan29k/spotify-anticensor-addons/main/docs/readme-anticensor.md"
 }
